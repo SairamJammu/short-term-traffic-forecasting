@@ -1,0 +1,17 @@
+*.pkl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.ppt binary
+*.PPT binary
+*.pptx binary
+*.docx binary
+*.mp4 binary
+*.h5 binary
+*.ipynb text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.ps1 text eol=lf

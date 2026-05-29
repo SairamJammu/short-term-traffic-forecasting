@@ -29,7 +29,7 @@ Short-term traffic forecasting helps transportation systems anticipate congestio
 - Implemented temporal baselines: Historical Average, LSTM, GRU, and TCN.
 - Implemented a Graph WaveNet baseline using graph convolution, dilated temporal convolutions, and learned adaptive adjacency.
 - Designed ablation variants that add weather features, road metadata, multi-stream encoders, weather-conditioned gating, and GCN-level road feature injection.
-- Produced benchmark tables, sensor visualizations, road distribution plots, horizon comparisons, and an interactive traffic animation.
+- Produced final comparison charts, sensor visualizations, road distribution plots, and an interactive traffic animation.
 
 ## Model Results
 
@@ -62,19 +62,27 @@ The main takeaway: temporal-only models plateau around 4.4 to 4.6 mph MAE at the
 |-- README.md
 |-- requirements.txt
 |-- data/
-|   `-- README.md
-|-- notebooks/
-|   `-- README.md
-|-- results/
 |   |-- README.md
-|   `-- metrics_summary.csv
+|   `-- adj_METR-LA.pkl
+|-- demos/
+|   |-- metr_la_synced.html
+|   `-- metr_la_synced_copy.html
 |-- docs/
-|   `-- README.md
-|-- PORTFOLIO_ENTRY.md
-`-- REPO_PUBLISHING.md
+|   |-- Final_Project_Part1_Report.pdf
+|   |-- Short_term_traffic_forecasting_final_project.pptx
+|   |-- Short_term_traffic_forecasting_notebook_colab.pdf
+|   `-- TRAFFI_1.PPT
+|-- media/
+|   `-- demo_recording_2026-04-27.mp4
+|-- notebooks/
+|   `-- short_term_traffic_forecasting_final_project.ipynb
+|-- results/
+|   |-- metrics_summary.csv
+|   `-- figures/
+`-- private/
 ```
 
-Large local artifacts such as the executed notebook, PowerPoint files, HTML demo, MP4 demo, and figures are documented in this repository and should be uploaded with Git LFS or through a local `git push` once Git is installed.
+`private/` is intentionally ignored from Git because it contains personal files that should not be published with the project.
 
 ## How To Run
 
@@ -86,8 +94,16 @@ pip install -r requirements.txt
 ```
 
 3. Download the METR-LA speed file using the instructions in [data/README.md](data/README.md).
-4. Open the final notebook from the local project folder or upload it to `notebooks/` with Git LFS.
-5. Run the notebook from top to bottom to reproduce preprocessing, model training, evaluation, and plots.
+4. Open [notebooks/short_term_traffic_forecasting_final_project.ipynb](notebooks/short_term_traffic_forecasting_final_project.ipynb).
+5. Run the notebook from top to bottom. The notebook downloads public dataset files when needed and reproduces preprocessing, model training, evaluation, and plots.
+
+## Visual Results
+
+![Full benchmark comparison](results/figures/fig_full_benchmark_comparison.png)
+
+![Forecast horizon comparison](results/figures/fig_horizon_comparison.png)
+
+![Sensor map](results/figures/fig_sensor_map.png)
 
 ## Main References
 

@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local/private files that should not be published with the project
+private/
+
+# Optional raw dataset cache. Keep this ignored unless publishing through Git LFS.
+data/METR-LA.h5
+*.pt
+*.pth
+*.ckpt

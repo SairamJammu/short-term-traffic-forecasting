@@ -1,0 +1,10 @@
+Group,Model,Uses Road Graph,External Context,MAE@60,RMSE@60,MAPE@60,Source
+Traditional,Historical Average,No,No,6.99,13.89,17.54%,Published benchmark
+Temporal,LSTM,No,No,4.47,7.89,12.67%,This project
+Temporal,GRU,No,No,4.47,7.82,12.38%,This project
+Temporal,TCN,No,No,4.51,7.71,12.55%,This project
+Spatial,DCRNN,Yes,No,3.60,7.60,10.50%,Li et al. 2018
+Spatial,Graph WaveNet,Yes,No,3.53,7.37,10.01%,Wu et al. 2019
+GWN Ours,Graph WaveNet Baseline,Yes,No,3.54,,10.19%,This project
+GWN Ours,GWN + Weather + Road,Yes,Weather + road,3.53,7.28,10.06%,This project
+GWN Ours,GWN + GCN Road Injection,Yes,Weather + road,3.53,7.30,9.88%,This project
